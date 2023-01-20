@@ -6,7 +6,8 @@ Give a brief description of what a BRS is in general.
 
 Add links to pages you read along with notes from readings.
 
-## SWEBOKwiki [Business or Mission AnalysisLinks to an external site.](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+## SWEBOKwiki Business or Mission Analysis 
+Link: https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 
 ## 29148-2018 6.2 Business or mission analysis process
@@ -18,10 +19,12 @@ Add links to pages you read along with notes from readings.
 ## 29148-2018 9.3 Business requirements specification (BRS) content
 
 
-## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst  Links to an external site.(through step 4)
+## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst
+Link: https://www.bridging-the-gap.com/business-analysis-process/ (through step 4)
 
 
-## [Research / Information LiteracyLinks to an external site.](https://sites.google.com/site/profvanselow/success/research)
+## Research / Information Literacy
+Link: https://sites.google.com/site/profvanselow/success/research
 
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
