@@ -1,1 +1,0 @@
-This is a placeholder subpage for the start of the project. 
