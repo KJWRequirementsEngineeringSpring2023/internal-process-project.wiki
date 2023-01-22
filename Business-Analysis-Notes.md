@@ -1,3 +1,5 @@
+The Business Analysis Document can be found [here](https://github.com/KJWRequirementsEngineeringSpring2023/internal-process-project/blob/d6355ae57f0bce2e3fd8eab109b5dd88c6686ccd/Business%20Analysis.md). 
+
 # Business Requirements Specification (BRS)
 
 Give a brief description of what a BRS is in general.
