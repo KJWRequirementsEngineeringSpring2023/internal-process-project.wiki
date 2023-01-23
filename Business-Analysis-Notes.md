@@ -10,7 +10,32 @@ Add links to pages you read along with notes from readings.
 
 ## SWEBOKwiki Business or Mission Analysis 
 Link: https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
-
+* To properly complete an engineering project, we first need to understand the context.
+* * What are the enterprise's strategic goals?
+* * What are the needs, expectations, and requirements of stakeholders?
+* * What are the perspectives of the users, acquirers, and customers?
+* The purpose of mission analysis (aka market analysis or business analysis).
+* * Understand mission or market problem or opportunity. 
+* * Analyze where solutions may exist.
+* * Initiate the life cycle of a potential solution to use the opportunity to solve the problem. 
+* Steps to complete a business analysis process.
+* Review enterprise mission, vision, and operations. 
+* * Identify gaps and opportunities in operations. 
+* * Identify stakeholders and evaluate possible solutions. 
+* * Perform modeling, simulation, and analysis to understand the best solution. 
+* * Define the basic structure of the solution such as expectations, missions, and goals.
+* * Provide and receive feedback on solution structure. 
+* * Define deployment, support, and retirement of the solution. 
+* The artifacts produced through completion of business analysis. 
+* * Recommendations for revisions to the enterprise. 
+* * Operational concept document. 
+* * Mission analysis and definition reports. 
+* * Set of business needs. 
+* * Life-cycle concepts. 
+* * System analysis (i.e. use case diagrams).
+* * Analysis of alternative solutions. 
+* * Market study and analysis. 
+* * Set of business requirements (business requirements specification). 
 
 ## 29148-2018 6.2 Business or mission analysis process
 
