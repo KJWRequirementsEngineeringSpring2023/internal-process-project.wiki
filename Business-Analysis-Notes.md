@@ -1,8 +1,8 @@
-The Business Analysis Document can be found [here](https://github.com/KJWRequirementsEngineeringSpring2023/internal-process-project/blob/d6355ae57f0bce2e3fd8eab109b5dd88c6686ccd/Business%20Analysis.md). 
+The Business Analysis Document for this project can be found [here](https://github.com/KJWRequirementsEngineeringSpring2023/internal-process-project/blob/d6355ae57f0bce2e3fd8eab109b5dd88c6686ccd/Business%20Analysis.md). 
 
 # Business Requirements Specification (BRS)
 
-Give a brief description of what a BRS is in general.
+Business Requirements Specification (BRS) is a critical preliminary step to any software project. The BRS typically exists as a document that describes the scope, business objectives, requirements, features, feedback, and other important information pertaining to the successful completion of the project. 
 
 # Reading Notes
 
@@ -169,4 +169,7 @@ Link: https://sites.google.com/site/profvanselow/success/research
 
 # My Business Analysis
 
-Describe what you did to prepare to create the BRS.
+Our steps to complete our business analysis include:
+1. Researching and contacting potential sponsors. 
+2. Identifying sponsor needs through preliminary research and contact on their business. 
+3. Creating a comprehensive business analysis document (linked above) to detail the progress of the project. 
