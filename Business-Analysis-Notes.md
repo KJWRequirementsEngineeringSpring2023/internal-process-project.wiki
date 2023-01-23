@@ -6,7 +6,7 @@ Business Requirements Specification (BRS) is a critical preliminary step to any 
 
 # Reading Notes
 
-Add links to pages you read along with notes from readings.
+Below are notes taken by Katarya Johnson-Williams on the readings necessary to complete the Business Analysis Document for the project. Each reading is credited above the notes taken. 
 
 ## SWEBOKwiki Business or Mission Analysis 
 Link: https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
