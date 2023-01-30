@@ -1,4 +1,4 @@
-The Business Analysis Document for this project can be found [here](https://github.com/KJWRequirementsEngineeringSpring2023/internal-process-project/blob/d6355ae57f0bce2e3fd8eab109b5dd88c6686ccd/Business%20Analysis.md). 
+The Business Analysis Document for this project can be found [here](https://github.com/KJWRequirementsEngineeringSpring2023/private-business-documents/blob/main/Business%20Analysis.md). 
 
 # Business Requirements Specification (BRS)
 
