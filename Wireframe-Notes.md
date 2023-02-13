@@ -1,11 +1,11 @@
 # Wireframe Fidelity
-### Low
+### Low-Fidelity
 Low-fidelity wireframes are most useful for visualizing high-level ideas that can be merged with other visions to create an ideal version of the product that meets stakeholder needs. This is the first iteration of the wireframe and is not expected to be highly detailed. 
 
-### Medium
+### Medium-Fidelity
 Medium-fidelity wireframes are utilized to further consolidate ideas and create a more solid vision for the product. The best ideas collected at the beginning of the design process will be given more detail in a medium-fidelity wireframe. 
 
-### High
+### High-Fidelity
 High-fidelity wireframes are prototypes meant to mimic the interface of the product being developed. These wireframes should be polished and detailed to demonstrate to the development team and other stakeholders how the final product should look. This wireframe may include clickable buttons or scrollable menus to simulate navigation features in the final product. 
 
 ### Why do we use wireframes?
