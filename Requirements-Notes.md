@@ -1,5 +1,3 @@
-> Note- In lieu of limitations on wiki pages for a private repository, please treat this as a reasonable alternative.
-
 # General Requirement Statement Notes 
 
 ## Product and Process Requirements 
@@ -27,8 +25,6 @@
 
 
 # Resources
-<!--NfK: Leave these links for now, I'll troubleshoot at a later date-->
-
 <!--Zettelkästen links not working as intended, so I escaped the first bracket 
 to at least make them display properly until issue can be resolved-->
 
