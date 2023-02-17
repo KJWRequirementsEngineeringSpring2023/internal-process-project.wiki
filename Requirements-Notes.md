@@ -1,5 +1,7 @@
 # General Requirement Statement Notes 
 
+"Say I use this quite from a source" [^1]
+
 ## Product and Process Requirements 
 
 ## Functional & Non-Functional Requirements 
