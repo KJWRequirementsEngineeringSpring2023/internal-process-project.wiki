@@ -1,4 +1,4 @@
-View [User Characteristics](https://github.com/KJWRequirementsEngineeringSpring2023/private-business-documents/blob/main/User%20Characteristics.md). 
+View [User Characteristics](https://github.com/KJWRequirementsEngineeringSpring2023/internal-process-project/wiki/User-Characteristics). 
 
 ## General Techniques
 
