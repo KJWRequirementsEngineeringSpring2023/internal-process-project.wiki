@@ -1,3 +1,5 @@
+View [User Characteristics](https://github.com/KJWRequirementsEngineeringSpring2023/private-business-documents/blob/main/User%20Characteristics.md). 
+
 ## General Techniques
 
 Identify and describe in your own words all of the bulleted techniques for requirements elicitation in general. (Interviews, scenarios, etc.)
