@@ -1,22 +1,34 @@
 ## Stakeholders
 
-Make a bulleted list of the stakeholders or the classes of stakeholders and describe how they will influence the organization and business or will be related to the development and operation of the system.
+> Make a bulleted list of the stakeholders or the classes of stakeholders and describe how they will influence the organization and business or will be related to the development and operation of the system.
 Acquire or create and include an [Org. Chart.](https://en.wikipedia.org/wiki/Organizational_chart) if applicable.
+
+- **Clients of Infotect:** Clients will be the primary user of this system, thus their experience/feedback will be most heavily weighted by the development team. The secondary and tertiary users listed below all have an interest in improving satisfaction and utilization of this system.
+- **Infotect Support Team:** The support staff at Infotect are the other primary users of the system. As the ones responding to tickets created by clients, support staff are important to development and have an interest in the ease of organizing/responding to tickets. Their feedback will be the other proportionately heavy-weighted category of feedback for the development team.
+- **Infotect Leadership:** Leadership has an interest in increasing the efficiency of the support team. 
 
 ## User Characteristics
 
-Describe the general characteristics of the intended groups of users of your software including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise.
+> Describe the general characteristics of the intended groups of users of your software including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise.
 
 ## Elicitation Plan 
 
-Describe which techniques you will employ for your project in detail. At a minimum, your plan should include:
-Interviews of multiple stakeholders.
-List questions you will ask.
-Prototypes.
-Look ahead to the Mockup and Prototype assignments. 
-Plan what you will use to make your prototype and how you will use it to elicit requirements 
-User stories. Look ahead to the User stories assignment.
-Plan how you will gather, form, and document user stories.
+> Describe which techniques you will employ for your project in detail. At a minimum, your plan should include:
+> 
+> - Interviews of multiple stakeholders.
+>     - List questions you will ask.
+> - Prototypes.
+>     - Look ahead to the Mockup and Prototype assignments. 
+>     - Plan what you will use to make your prototype and how you will use it to elicit requirements 
+> - User stories. Look ahead to the User stories assignment.
+>     - Plan how you will gather, form, and document user stories.
+
+### Stakeholder Interviews
+Interviews will be conducted by assembling focus groups of the stakeholder groups listed above. Anticipated questions include, but are not limited to the following:
+- How would you rank the importance of select qualities of the new system? Ease of use, improved response time/quality, etc.
+- At a high level overview, describe your interactions with the current system.
+- What are some benefits, complaints, or other notes about the current system?
+- Ar there any features of the current system that should 
 
 It may also be beneficial to conduct an observation. 
 Plan to elicit requirements related to functionality, performance, usability, interface, and database.
