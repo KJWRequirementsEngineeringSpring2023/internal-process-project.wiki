@@ -28,7 +28,10 @@ Interviews will be conducted by assembling focus groups of the stakeholder group
 - How would you rank the importance of select qualities of the new system? Ease of use, improved response time/quality, etc.
 - At a high level overview, describe your interactions with the current system.
 - What are some benefits, complaints, or other notes about the current system?
-- Ar there any features of the current system that should 
+- Are there any features of the current system that should be included in the new system?
+
+### Prototypes
+Prototypes will be designed with the same process as the final product, and will be closer to a "rolling change" than a standalone software. This will be easier for the development team as the prototype is effectively snapshots of the final product. 
 
 It may also be beneficial to conduct an observation. 
 Plan to elicit requirements related to functionality, performance, usability, interface, and database.
