@@ -28,14 +28,14 @@ Acquire or create and include an [Org. Chart.](https://en.wikipedia.org/wiki/Org
 >     - Plan how you will gather, form, and document user stories.
 
 ### Stakeholder Interviews
-> Interviews will be conducted by assembling focus groups of the stakeholder groups listed above. Anticipated questions include, but are not limited to > > the following:
+> Interviews will be conducted by assembling focus groups of the stakeholder groups listed above. Anticipated questions include, but are not limited to the following:
 > - How would you rank the importance of select qualities of the new system? Ease of use, improved response time/quality, etc.
 > - At a high level overview, describe your interactions with the current system.
 > - What are some benefits, complaints, or other notes about the current system?
 > - Are there any features of the current system that should be included in the new system?
 
 ### Prototypes
-> Prototypes will be designed with the same process as the final product, and will be closer to a "rolling change" than a standalone software. This will > be easier for the development team as the prototype is effectively snapshots of the final product. 
+> Prototypes will be designed with the same process as the final product, and will be closer to a "rolling change" than a standalone software. This will be easier for the development team as the prototype is effectively snapshots of the final product. 
 
 ### User Stories
 > In any interviews/other feedback outreach activities, the opportunity to write a user story will be provided. Participants will be given a template > > > asking them to list their relation to the system and a brief description of something they want to see with the system. At the end of these activities, > the stories will be collected, filtered, and entered as artifacts into the project's GitHub repository.
