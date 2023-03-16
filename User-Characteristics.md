@@ -11,6 +11,10 @@ Acquire or create and include an [Org. Chart.](https://en.wikipedia.org/wiki/Org
 
 > Describe the general characteristics of the intended groups of users of your software including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise.
 
+- **Clients of Infotect:** Clients can have no assumed level of technical expertise, so their usability will be affected by the complexity of the system.
+- **Infotect Support Team:** Technical expertise is highest within this stakeholder group. The main concern for the support team is to have additional information on the tickets like a multiplicity value, categorization/urgency, and other similar items.
+- **Infotect Leadership:** There are no special notes for this stakeholder group that will affect usability of the system.
+
 ## Elicitation Plan 
 
 > Describe which techniques you will employ for your project in detail. At a minimum, your plan should include:
@@ -33,5 +37,8 @@ Interviews will be conducted by assembling focus groups of the stakeholder group
 ### Prototypes
 Prototypes will be designed with the same process as the final product, and will be closer to a "rolling change" than a standalone software. This will be easier for the development team as the prototype is effectively snapshots of the final product. 
 
-It may also be beneficial to conduct an observation. 
-Plan to elicit requirements related to functionality, performance, usability, interface, and database.
+### User Stories
+In any interviews/other feedback outreach activities, the opportunity to write a user story will be provided. Participants will be given a template asking them to list their relation to the system and a brief description of something they want to see with the system. At the end of these activities, the stories will be collected, filtered, and entered as artifacts into the project's GitHub repository.
+
+> It may also be beneficial to conduct an observation. 
+> Plan to elicit requirements related to functionality, performance, usability, interface, and database.
