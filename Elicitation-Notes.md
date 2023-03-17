@@ -32,16 +32,38 @@ View [User Characteristics](https://github.com/KJWRequirementsEngineeringSpring2
 
 ## Examples of Stakeholders
 
-> List and describe typical examples of software stakeholders. (SWEBOK 2.2)
+<!-- List and describe typical examples of software stakeholders. (SWEBOK 2.2) -->
+
+A stakeholder is anyone influenced by or who has an influence on the results of a software project. Stakeholders include many individuals and groups that widely vary depending on the project. Below is a graphic of some potential stakeholders that can be involved in a software project. 
+
+![image](https://user-images.githubusercontent.com/71856013/225782495-7ad45d37-2934-40d5-b865-dfa72b9c51c5.png)
+
+Some examples of software stakeholders include but are not limited to the following: 
+
+* Direct Users: These stakeholders are the individuals directly operating the software deliverables of the project. These users can be customers of the clients, employees that will use the software internally, or some other user group related to business operations. These are the primary users of the product so their experience and feedback must be a priority throughout the development process. 
+
+* Indirect Users: These stakeholders are individuals that do not directly use the software deliverables but may assist the direct users or need to understand the software for their business function. These users can be employees that assist customers or customers themselves (i.e. parents helping their children). These users will need proper documentation or demos that exists in plain language to inform them of how the software works. 
+
+* Regulators: These stakeholders are individuals or groups potentially outside the organization that enforces regulatory laws or other policies on the software deliverables. This includes government agencies, legal teams, or corporate policy enforcers. These stakeholders will need proper notification and assurance that the deliverables meet critical guidelines required by law or corporate policy. 
+
+* Software Engineers/Developers: These stakeholders are individuals that make up the team building the deliverables for the project. Communication between the project manager and the development team is critical for the success of the software deliverable. The project manager must monitor the progress of development, update the development team on changes to the requirements, and keep a clear line of communication between the client and development team stakeholders. 
+
+* Sponsor: These stakeholders are the main funders or initiators of a software project and often are financially responsible for supporting the software project to completion. The sponsor can be a company executive, team lead, or another individual in a decision-making position. These stakeholders must stay informed on the progress and status of the project in order to remain confident in the success of the deliverables. A sponsor who is not informed or confident in the software project may decide to postpone or cancel development altogether and take their business elsewhere. 
+
+**Sources:** Software Requirements, Third Edition (Pg. 26-29), SWEBOK Ch. 2 Section 2.2 Process Actors (Pg. 35)
 
 ## Identifying Stakeholders
 
-> Describe how you can go about identifying stakeholders involved with software engineering projects.
+<!-- Describe how you can go about identifying stakeholders involved with software engineering projects. -->
+
+
+
+**Sources:**
 
 ## Sources
 
-> Identify and describe in your own words all of the bulleted sources from which requirements can be elicited in general. (SWEBOK 3.1)
+<!-- Identify and describe in your own words all of the bulleted sources from which requirements can be elicited in general. (SWEBOK 3.1) -->
 
-## Reading Notes
 
-> For any other reading followed by notes from the reading related to sources.
+
+**Sources:**
